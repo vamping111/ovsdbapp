@@ -20,7 +20,7 @@ This package contains Python OVSDB Application Library test files.
 
 Name:       python-%{library}
 Version:    2.5.0
-Release:    1.ROCKIT6@BUILDID@%{?dist}
+Release:    1.ROCKIT7Test@BUILDID@%{?dist}
 Summary:    Python OVSDB Application Library
 License:    ASL 2.0
 URL:        http://launchpad.net/%{library}/
